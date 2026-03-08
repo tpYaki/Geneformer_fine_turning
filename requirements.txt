@@ -1,0 +1,9 @@
+# Geneformer is installed from the Hugging Face repo, not PyPI.
+# From the directory containing this file (script/Geneformer):
+#
+#   git lfs install
+#   git clone https://huggingface.co/ctheodoris/Geneformer /path/to/Geneformer
+#   pip install -e /path/to/Geneformer
+#
+# Then set GENEFORMER_MODEL_PATH to the clone root (or fine_tuned_models subdir)
+# and run: python run_geneformer_minimal.py
