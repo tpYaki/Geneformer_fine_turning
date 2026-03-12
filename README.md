@@ -109,6 +109,8 @@ python run_geneformer_minimal.py
 
 See `run_geneformer_minimal.py` for the exact steps and configurable paths.
 
+**PBMC fine-tune + KO/OE:** For fine-tuning on local PBMC data (disease, severity, cell type) and running in silico KO/OE for a specific gene, see **`PBMC_finetune_KO_OE.ipynb`** (Jupyter notebook). Set `GENE_A_ENSEMBL_ID` and paths at the top, then run cells in order.
+
 ## References
 
 - [Geneformer on Hugging Face](https://huggingface.co/ctheodoris/Geneformer)
